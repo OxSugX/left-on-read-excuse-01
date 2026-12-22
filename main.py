@@ -7,7 +7,7 @@ entry.txt UTF-8, 1 to 240 characters, one line.
 
 import os
 
-ENTRY = 'I left you on read because my reply needed a committee, a snack and a personality I only rent on weekends.'
+ENTRY = 'I left you on read because my reply needed a committee vote, a snack break, and the personality I only rent on weekends.'
 LIMIT = 240
 
 
